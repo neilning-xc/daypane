@@ -1,6 +1,7 @@
 {
   "weather": {
     "city": "上海嘉定",
+    "cityEn": "Jiading, Shanghai",
     "lat": 31.383,
     "lon": 121.265
   },
