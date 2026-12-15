@@ -8,11 +8,8 @@
     "preset": "daily",
     "modules": [
       "news",
-      "ai",
       "weather",
-      "market",
       "clocks",
-      "mlb",
       "quote"
     ],
     "width": 1072,
