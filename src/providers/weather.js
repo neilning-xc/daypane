@@ -17,7 +17,7 @@ const WMO = {
 const wmo = (c) => WMO[c] ?? `码${c}`;
 
 export async function getWeather() {
-  const { lat, lon, city } = getConfig().weather;
+  const { lat, lon, city, cityEn } = getConfig().weather;
   // 一次请求同时供页 1（当前天气）与页 2（日出日落 / 未来几天）使用。
   // 多取 4 天不会增加请求数，也不用为慢信息再接一个数据源。
   const url =
@@ -61,6 +61,7 @@ export async function getWeather() {
     return {
       ok: true,
       city,
+      cityEn,
       temp,
       humidity: num(c.relative_humidity_2m),
       code,
