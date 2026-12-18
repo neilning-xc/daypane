@@ -1,9 +1,6 @@
 name: Render Kindle Screen
 
 on:
-  # Avoid the busy top of the hour; GitHub may still delay scheduled runs.
-  schedule:
-    - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
     inputs:
       requested_at:
